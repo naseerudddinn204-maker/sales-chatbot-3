@@ -51,7 +51,7 @@ export default function App() {
   }
   if (path.startsWith('/admin/')) return <AdminDashboard />;
   if (path.startsWith('/embed/')) return <EmbedChat slug={decodeURIComponent(path.split('/embed/')[1] || 'sales-chatbot')} />;
-  if (path === '/chatbots') return <><ChatbotCatalog /><AiAgentBubble /></>;
+  if (path === '/chatbots') return <><PublicLayout page="demos"><ChatbotCatalog /></PublicLayout><AiAgentBubble /></>;
   if (path === '/workspace') return <><AiToolsPlatform /><AiAgentBubble /></>;
   if (path === '/') return <><PublicLayout page="home"><HomePage /></PublicLayout><AiAgentBubble /></>;
 

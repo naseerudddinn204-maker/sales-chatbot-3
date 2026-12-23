@@ -229,3 +229,110 @@ main :is(div, article, section, button, a)[class*="rounded-"][class*="bg-gray-50
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Reference-inspired OrkenAI homepage. Scoped to the homepage only. */
+body:has(.orken-reference-home) { background: #f7f8fc; }
+body:has(.orken-reference-home) > #root > div > header,
+body:has(.orken-reference-home) header.sticky {
+  background: #080d29 !important;
+  border-color: rgba(148,163,184,.16) !important;
+  color: #fff !important;
+}
+body:has(.orken-reference-home) header strong { color: #fff !important; }
+body:has(.orken-reference-home) header nav a { color: #cbd5e1 !important; border-color: transparent !important; }
+body:has(.orken-reference-home) header nav a:hover,
+body:has(.orken-reference-home) header nav a.border-blue-200 { background: rgba(59,130,246,.18) !important; color: #fff !important; }
+body:has(.orken-reference-home) header button { color: #fff !important; border-color: #334155 !important; }
+body:has(.orken-reference-home) footer {
+  background: #080d29 !important;
+  border-color: rgba(148,163,184,.15) !important;
+  color: #9ca9c5 !important;
+}
+.orken-reference-home { background:#f7f8fc; color:#10172e; overflow:hidden; }
+.orken-reference-home .or-hero { background:radial-gradient(circle at 80% 35%,rgba(91,54,150,.28),transparent 35%),#080d29; color:#fff; }
+.orken-reference-home .or-hero-inner { max-width:1180px; margin:auto; padding:64px 28px 58px; display:grid; grid-template-columns:1.08fr .92fr; gap:64px; align-items:center; }
+.orken-reference-home .or-eyebrow,.orken-reference-home .or-kicker { display:inline-flex; align-items:center; gap:7px; color:#63d8e7; font-size:10px; font-weight:800; letter-spacing:.17em; }
+.orken-reference-home .or-eyebrow { border:1px solid rgba(94,234,212,.25); background:rgba(45,212,191,.07); border-radius:30px; padding:7px 11px; }
+.orken-reference-home .or-hero h1 { max-width:650px; margin:18px 0 14px; font-size:clamp(36px,4.2vw,57px); line-height:1.07; letter-spacing:-.045em; font-weight:850; color:#f8fafc; }
+.orken-reference-home .or-hero h1 span { background:linear-gradient(95deg,#35d5df,#6687ff 52%,#b18aff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.orken-reference-home .or-hero-copy>p { max-width:540px; color:#aab6d0; font-size:14px; line-height:1.8; }
+.orken-reference-home .or-actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:24px; }
+.orken-reference-home .or-primary,.orken-reference-home .or-secondary { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:9px; padding:11px 15px; font-size:12px; font-weight:750; text-decoration:none; }
+.orken-reference-home .or-primary { background:#315cf5; color:#fff; }
+.orken-reference-home .or-primary:hover { background:#2448d4; }
+.orken-reference-home .or-secondary { background:#17213e; border:1px solid #34405e; color:#e2e8f0; }
+.orken-reference-home .or-trust { display:flex; flex-wrap:wrap; gap:10px 20px; margin-top:25px; padding-top:16px; border-top:1px solid rgba(148,163,184,.16); color:#a8b4cd; font-size:10px; }
+.orken-reference-home .or-trust span:before { content:'•'; color:#5eead4; margin-right:7px; }
+.orken-reference-home .or-chat-preview { max-width:430px; width:100%; justify-self:end; border:1px solid rgba(148,163,184,.2); border-radius:17px; padding:17px; background:rgba(17,27,57,.88); box-shadow:0 22px 60px rgba(0,0,0,.28); }
+.orken-reference-home .or-chat-top { display:flex; align-items:center; gap:10px; padding-bottom:13px; border-bottom:1px solid rgba(148,163,184,.15); }
+.orken-reference-home .or-bot-icon { display:grid; place-items:center; width:32px; height:32px; border-radius:9px; color:#07132c; background:linear-gradient(135deg,#49d8e7,#4f7bff); }
+.orken-reference-home .or-chat-top strong { display:block; color:#fff; font-size:12px; }.orken-reference-home .or-chat-top small { display:block; margin-top:3px; color:#8998b8; font-size:9px; }
+.orken-reference-home .or-live { margin-left:auto; border:1px solid rgba(52,211,153,.25); border-radius:20px; padding:4px 8px; color:#6ee7b7; font-size:9px; font-weight:800; }
+.orken-reference-home .or-user-bubble { width:fit-content; max-width:90%; margin:17px 0 10px auto; border-radius:10px 10px 3px 10px; background:#315cf5; padding:10px 12px; color:#fff; font-size:11px; }
+.orken-reference-home .or-reply { border:1px solid rgba(148,163,184,.15); border-radius:10px; background:#1c294a; padding:12px; color:#d1d9e9; font-size:11px; line-height:1.6; }
+.orken-reference-home .or-chat-tools { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; margin-top:10px; }
+.orken-reference-home .or-chat-tools span { display:flex; align-items:center; justify-content:center; gap:5px; border:1px solid rgba(148,163,184,.13); border-radius:8px; padding:9px 3px; color:#b9c6df; font-size:9px; }
+.orken-reference-home .or-tools-section,.orken-reference-home .or-process-section,.orken-reference-home .or-capabilities-section { max-width:1180px; margin:auto; padding:62px 28px; }
+.orken-reference-home .or-section-heading { display:flex; justify-content:space-between; align-items:end; gap:20px; }
+.orken-reference-home .or-section-heading h2,.orken-reference-home .or-process-section h2,.orken-reference-home .or-capabilities-section h2 { margin:8px 0 8px; color:#10172e; font-size:clamp(25px,3vw,34px); line-height:1.15; letter-spacing:-.035em; font-weight:850; }
+.orken-reference-home .or-section-heading p,.orken-reference-home .or-process-section>p,.orken-reference-home .or-capabilities-section>div:first-child>p { max-width:570px; color:#68738a; font-size:12px; line-height:1.7; }
+.orken-reference-home .or-section-heading>a { display:inline-flex; align-items:center; gap:6px; flex-shrink:0; color:#315cf5; font-size:11px; font-weight:800; }
+.orken-reference-home .or-tool-layout { display:grid; grid-template-columns:1.2fr .8fr; gap:18px; margin-top:27px; }
+.orken-reference-home .or-feature-tool { min-height:245px; display:flex; flex-direction:column; align-items:flex-start; border-radius:16px; padding:25px; background:linear-gradient(135deg,#111a3a,#171d4b); color:#fff; text-decoration:none; }
+.orken-reference-home .or-mini-label { display:flex; align-items:center; gap:6px; border:1px solid rgba(94,234,212,.2); border-radius:20px; padding:5px 8px; color:#77e5e7; font-size:8px; font-weight:800; letter-spacing:.08em; }
+.orken-reference-home .or-feature-tool h3 { margin:19px 0 7px; color:#fff; font-size:19px; font-weight:800; }
+.orken-reference-home .or-feature-tool>p { max-width:470px; color:#c0cbe0; font-size:11px; line-height:1.7; }
+.orken-reference-home .or-chips { display:flex; flex-wrap:wrap; gap:7px; margin-top:13px; }
+.orken-reference-home .or-chips span { border:1px solid rgba(148,163,184,.25); border-radius:20px; padding:5px 9px; color:#cbd5e1; font-size:9px; }
+.orken-reference-home .or-demo-link { display:inline-flex; align-items:center; gap:5px; margin-top:auto; border-radius:7px; background:#fff; padding:7px 10px; color:#17213e; font-size:10px; font-weight:800; }
+.orken-reference-home .or-tool-list { display:grid; gap:9px; }
+.orken-reference-home .or-tool-row { display:flex; align-items:center; gap:11px; border:1px solid #e6e9f1; border-radius:11px; background:#fff; padding:13px; color:#1a2340; text-decoration:none; }
+.orken-reference-home .or-tool-row>span { display:grid; place-items:center; width:30px; height:30px; flex-shrink:0; border-radius:8px; background:#eef2ff; color:#5265dc; }
+.orken-reference-home .or-tool-row>div { flex:1; min-width:0; }.orken-reference-home .or-tool-row strong { display:block; font-size:11px; }.orken-reference-home .or-tool-row small { display:block; margin-top:4px; color:#7b8498; font-size:9px; line-height:1.45; }.orken-reference-home .or-tool-row>svg { color:#8b95aa; }
+.orken-reference-home .or-output-section { background:radial-gradient(circle at 85% 10%,rgba(91,54,150,.22),transparent 32%),#080d29; color:#fff; }
+.orken-reference-home .or-output-inner { max-width:1180px; margin:auto; padding:62px 28px; }
+.orken-reference-home .or-output-inner h2 { margin:9px 0 8px; color:#fff; font-size:clamp(25px,3vw,34px); line-height:1.13; letter-spacing:-.035em; font-weight:850; }
+.orken-reference-home .or-output-intro { color:#aab6d0; font-size:12px; line-height:1.7; }
+.orken-reference-home .or-output-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:18px; margin-top:26px; align-items:stretch; }
+.orken-reference-home .or-input-preview { border:1px solid rgba(148,163,184,.15); border-radius:12px; background:#111a37; padding:17px; }
+.orken-reference-home .or-input-preview>small,.orken-reference-home .or-email-head>span { color:#9aa8c5; font-size:8px; font-weight:800; letter-spacing:.13em; }
+.orken-reference-home .or-input-preview label { display:block; margin-top:13px; color:#aab6d0; font-size:9px; }
+.orken-reference-home .or-input-preview label b { display:block; margin-top:5px; border:1px solid rgba(148,163,184,.12); border-radius:6px; background:#202b4b; padding:8px; color:#e3e9f5; font-size:10px; font-weight:500; }
+.orken-reference-home .or-input-preview>a { display:flex; align-items:center; justify-content:center; gap:7px; margin-top:13px; border-radius:7px; background:#315cf5; padding:9px; color:#fff; font-size:9px; font-weight:800; }
+.orken-reference-home .or-email-preview { border-radius:12px; background:#fff; padding:16px 18px; color:#27334a; box-shadow:0 12px 28px rgba(0,0,0,.16); }
+.orken-reference-home .or-email-head { display:flex; justify-content:space-between; gap:10px; border-bottom:1px solid #e9edf3; padding-bottom:10px; }
+.orken-reference-home .or-email-head a { color:#315cf5; font-size:8px; font-weight:800; }
+.orken-reference-home .or-email-body { border-left:2px solid #53c6bf; margin-top:12px; padding-left:12px; font-size:9px; line-height:1.65; }
+.orken-reference-home .or-email-body strong { font-size:10px; }.orken-reference-home .or-email-body p { margin-top:9px; color:#596579; }.orken-reference-home .or-email-body small { display:block; margin-top:14px; color:#7c879a; font-size:8px; }
+.orken-reference-home .or-process-section { padding-top:58px; padding-bottom:58px; }
+.orken-reference-home .or-process-section>p { margin-top:7px; }
+.orken-reference-home .or-steps { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:28px; }
+.orken-reference-home .or-steps article { position:relative; }
+.orken-reference-home .or-step-number { display:grid; place-items:center; width:30px; height:30px; border-radius:50%; color:#fff; font-size:9px; font-weight:800; }
+.orken-reference-home .step-0 { background:#4265ed; }.orken-reference-home .step-1 { background:#8a4fe3; }.orken-reference-home .step-2 { background:#16a6a8; }
+.orken-reference-home .or-step-line { position:absolute; top:15px; left:40px; right:0; height:1px; background:linear-gradient(90deg,#aab7d1,#e3e7ef); }
+.orken-reference-home .or-steps h3 { margin-top:14px; color:#19223a; font-size:12px; font-weight:800; }.orken-reference-home .or-steps p { margin-top:6px; color:#788298; font-size:10px; line-height:1.6; }
+.orken-reference-home .or-capabilities-section { display:grid; grid-template-columns:.8fr 1.2fr; gap:55px; padding-top:12px; padding-bottom:55px; }
+.orken-reference-home .or-capabilities-section h2 { font-size:25px; }.orken-reference-home .or-capability-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px 25px; }
+.orken-reference-home .or-capability-grid strong { color:#202a43; font-size:11px; }.orken-reference-home .or-capability-grid p { margin-top:5px; color:#7a8498; font-size:9px; line-height:1.6; }
+.orken-reference-home .or-cta { max-width:1124px; margin:0 auto 32px; display:flex; align-items:center; justify-content:space-between; gap:25px; border-radius:16px; background:radial-gradient(circle at 80% 0%,rgba(111,67,180,.25),transparent 35%),#11183c; padding:27px 32px; color:#fff; }
+.orken-reference-home .or-cta h2 { margin-top:8px; color:#fff; font-size:clamp(19px,2.5vw,26px); font-weight:850; letter-spacing:-.025em; }.orken-reference-home .or-cta p { max-width:650px; margin-top:7px; color:#b4bfd4; font-size:10px; line-height:1.65; }
+.orken-reference-home .or-cta>a { display:inline-flex; align-items:center; gap:8px; flex-shrink:0; border-radius:8px; background:#fff; padding:10px 14px; color:#17213e; font-size:10px; font-weight:800; }
+.orken-reference-home .or-safety-note { display:flex; align-items:center; justify-content:center; gap:7px; padding:0 15px 18px; color:#8490a7; font-size:9px; }
+@media(max-width:760px) {
+ .orken-reference-home .or-hero-inner { grid-template-columns:1fr; gap:30px; padding:44px 20px 40px; }
+ .orken-reference-home .or-hero h1 { font-size:39px; }
+ .orken-reference-home .or-chat-preview { justify-self:start; max-width:none; }
+ .orken-reference-home .or-tools-section,.orken-reference-home .or-process-section,.orken-reference-home .or-capabilities-section,.orken-reference-home .or-output-inner { padding-left:20px; padding-right:20px; }
+ .orken-reference-home .or-tool-layout,.orken-reference-home .or-output-grid,.orken-reference-home .or-capabilities-section { grid-template-columns:1fr; }
+ .orken-reference-home .or-steps { gap:15px; }
+ .orken-reference-home .or-cta { margin:0 20px 25px; padding:23px; align-items:flex-start; flex-direction:column; }
+}
+@media(max-width:520px) {
+ .orken-reference-home .or-hero h1 { font-size:34px; }
+ .orken-reference-home .or-section-heading { align-items:flex-start; flex-direction:column; }
+ .orken-reference-home .or-steps { grid-template-columns:1fr; gap:20px; }
+ .orken-reference-home .or-step-line { display:none; }
+ .orken-reference-home .or-capability-grid { gap:16px; }
+}

@@ -5,6 +5,7 @@ import { AiAgentBubble } from './components/AiAgentBubble';
 import { ChatbotCatalog } from './components/ChatbotCatalog';
 import { AiToolsPlatform } from './components/AiToolsPlatform';
 import { PublicLayout, PublicPages } from './components/PublicPages';
+import { HomePage } from './components/HomePage';
 
 export default function App() {
   useEffect(() => {
@@ -52,6 +53,7 @@ export default function App() {
   if (path.startsWith('/embed/')) return <EmbedChat slug={decodeURIComponent(path.split('/embed/')[1] || 'sales-chatbot')} />;
   if (path === '/chatbots') return <><ChatbotCatalog /><AiAgentBubble /></>;
   if (path === '/workspace') return <><AiToolsPlatform /><AiAgentBubble /></>;
+  if (path === '/') return <><PublicLayout page="home"><HomePage /></PublicLayout><AiAgentBubble /></>;
 
   const routeMap: Record<string, 'home' | 'ai-tools' | 'email' | 'automation' | 'social' | 'writer' | 'demos' | 'contact'> = {
     '/': 'home',
